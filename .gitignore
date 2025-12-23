@@ -1,0 +1,9 @@
+# Dependencies - ไม่ควรนำขึ้น Git เพราะมีขนาดใหญ่และ install ใหม่ได้
+node_modules/
+
+# System Files - ไฟล์ขยะของระบบปฏิบัติการ
+.DS_Store
+Thumbs.db
+
+# Build Output - ไฟล์ที่ได้จากการ Build (ถ้าต้องการซ่อน)
+dist/

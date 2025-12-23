@@ -1,0 +1,187 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+
+  html{
+    scroll-behavior: smooth;
+  }
+  body{
+    @apply overflow-x-hidden;
+  }
+   #menu li{
+    @apply p-2;
+   }
+  #menu li a {
+    @apply hover:text-green-500 text-[18px] block text-center;
+  }
+
+  /* Mobile Menu Styling & Animation */
+  .menu {
+    @apply max-h-0 overflow-hidden transition-all duration-500 ease-in-out md:max-h-none;
+  }
+
+  /* When checkbox is checked, show the menu */
+  #check-hamburger:checked ~ #menu {
+    /* A large enough value to show the whole menu */
+    @apply max-h-96;
+  }
+  .hamburger {
+    @apply block cursor-pointer w-[50px] h-[40px] relative;
+  }
+  .hamburger span {
+    @apply block bg-black h-[3px] w-[30px] absolute top-[50%]  rounded;
+  }
+
+  .hamburger span::before {
+    @apply content-[''] bg-black h-[3px] w-[30px] absolute rounded transition-all duration-100;
+    top: -10px;
+  }
+  .hamburger span::after {
+    @apply content-[''] bg-black h-[3px] w-[30px] absolute rounded transition-all duration-100;
+    top: 10px;
+  }
+
+  /* เมื่อ checkbox ถูกติ๊ก ให้ซ่อนเส้นกลาง */
+  #check-hamburger:checked ~ .hamburger span {
+    @apply bg-transparent;
+  }
+  /* เมื่อ checkbox ถูกติ๊ก ให้หมุนเส้นบนมาตรงกลาง */
+  #check-hamburger:checked ~ .hamburger span::before {
+    @apply rotate-45 w-[30px];
+    top: 0;
+  }
+  /* เมื่อ checkbox ถูกติ๊ก ให้หมุนเส้นล่างมาตรงกลาง */
+  #check-hamburger:checked ~ .hamburger span::after {
+    @apply -rotate-45 w-[30px];
+    top: 0;
+  }
+
+  .brandner-image img {
+    @apply w-auto;
+  }
+
+  .charcter {
+    animation: character-animation 5s linear infinite;
+  }
+
+  .virus-lg {
+    animation: rotate-virus-lg 5s linear infinite;
+  }
+
+  .virus-md {
+    animation: rotate-virus-md 5s linear infinite;
+  }
+
+  .virus-sm {
+    animation: rotate-virus-md 8s linear infinite;
+  }
+
+  @keyframes character-animation {
+    0% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(20px);
+    }
+    75% {
+      transform: translateY(-20px);
+    }
+    100% {
+      transform: translateY(0px);
+    }
+  }
+
+  @keyframes rotate-virus-lg {
+    0% {
+      transform: rotate(0deg);
+    }
+    50% {
+      transform: rotate(10deg);
+    }
+    75% {
+      transform: rotate(-10deg);
+    }
+    100% {
+      transform: rotate(0deg);
+    }
+  }
+  @keyframes rotate-virus-md {
+    0% {
+      transform: rotate(0deg);
+    }
+    50% {
+      transform: rotate(-10deg);
+    }
+    75% {
+      transform: rotate(10deg);
+    }
+    100% {
+      transform: rotate(0deg);
+    }
+  }
+
+  .counter-box p {
+    @apply text-gray-500 font-medium text-[20px];
+  }
+  .counter-box h2 {
+    @apply text-[28px] font-semibold text-gray-700;
+  }
+  .counter-box small {
+    @apply text-[18px] font-medium text-gray-400;
+  }
+
+  .what-we-do-list li{
+    @apply flex items-center;
+  }
+  .what-we-do-list li img{
+    @apply w-[20px] h-[20px] object-contain mr-2;
+  
+  }
+  .scroll-top-button{
+    @apply fixed bottom-5 right-5 bg-gray-200 w-[70px] h-[70px] rounded-full grid place-items-center shadow-lg cursor-pointer;
+  }
+  .scroll-top-value{
+    @apply w-[calc(100%_-_5px)] h-[calc(100%_-_5px)] rounded-full bg-white grid place-items-center;
+  }
+
+  .prevention-image img{
+    @apply md:w-[33%] ;
+  }
+
+  #contact-us{
+    @apply relative;
+  }
+  #contact-us::before {
+    content: "";
+    @apply absolute inset-0 bg-green-500;
+    z-index: -1;
+    clip-path: polygon(0 67%, 100% 38%, 100% 100%, 0% 100%);
+  }
+
+.border-bottom{
+  @apply  bg-green-500 w-[99%] h-[40px] absolute bottom-[-10px] left-[50%] translate-x-[-50%];
+ border-radius: 40px;
+  z-index: 0;
+}
+.border-bottom-2{
+  @apply  bg-green-600 w-[98%] h-[40px] absolute bottom-[-20px] left-[50%] translate-x-[-50%] ;
+ border-radius: 40px;
+  z-index: -1;
+}
+
+}
+
+@layer components {
+  .active{
+    @apply text-green-500;
+  }
+}
+
+@layer utilities {
+  .container {
+    @apply mx-auto max-w-[1024px] md:w-full mb-[60px] p-4;
+  }
+ 
+}

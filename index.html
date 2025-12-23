@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Covid-19 Awareness - Stay Safe</title>
+  <link href="./src/output.css" rel="stylesheet" />
+  <link rel="shortcut icon" href="./img/logo/logo.svg" type="image/x-icon">
+</head>
+
+<body>
+  <!-- navigation -->
+  <nav class="sticky top-0 left-0 bg-white z-30">
+    <div class="container relative flex justify-between items-center p-4 !mb-[0px]">
+      <a href="#"><img src="./img/logo/logo.svg" alt="logo" /></a>
+
+      <!-- Hamburger Checkbox (Controller) -->
+      <input type="checkbox" id="check-hamburger" class="hidden" />
+
+      <!-- Menu List -->
+
+      <ul id="menu"
+        class="menu absolute top-full left-0 z-10 w-full flex-col items-center space-y-4 bg-white md:static md:z-auto md:flex md:w-auto md:flex-row md:space-y-0 md:space-x-1 md:bg-transparent md:text-[16px] md:py-0">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#what-we-do">What we do?</a></li>
+        <li><a href="#prevention">Prevention</a></li>
+        <li><a href="#symptoms">Symptoms</a></li>
+        <li><a href="#contact-us">Contact us</a></li>
+      </ul>
+
+      <!-- Hamburger Icon (Label) -->
+
+      <label for="check-hamburger" class="hamburger md:hidden">
+        <span></span>
+      </label>
+    </div>
+  </nav>
+  <!-- End navigation -->
+  <!-- ------------------- Brandner -------------------  -->
+  <section class="container p-4" id="home">
+    <!-- ------------------- Brandner  Wrapper-------------------  -->
+    <div class="flex flex-col space-y-2 md:flex md:flex-col md:items-center lg:flex-row md:space-y-0">
+      <!-- ------------------- Brandner  Content -------------------  -->
+      <div class="flex flex-col gap-y-3 md:w-full lg:w-[60%]">
+        <small class="text-red-500 flex items-center"><img src="./img/brandner-logo/alert.svg" alt="alert"
+            class="mx-2" />
+          COVID-19 ALERT
+        </small>
+        <h1 class="text-[42px] font-bold leading-[56px]">
+          Together we fight <br />
+          COVID-19
+        </h1>
+        <h2 class="text-[22px] leading-[40px] text-gray-400">
+          Seque empowers you to get more done with <br />
+          intense focus and zero interruptions.Seque <br />
+          empowers you to get more done with intense <br />
+          focus and zero interruptions.
+        </h2>
+        <button class="text-white py-2 text-[22px] bg-green-400 rounded-full w-[200px] hover:bg-green-600">
+          Let us help
+        </button>
+      </div>
+      <!-- ------------------- End Brandner Content -------------------  -->
+      <!-- ------------------- Brandner Image -------------------  -->
+      <div class="brandner-image hidden md:flex md:relative md:w-[40%] md:mx-auto md:w-full">
+        <img src="./img/brandner-logo/Character.svg" alt="Character" class="charcter z-20" />
+        <img src="./img/brandner-logo/Shadows.svg" alt="Shadows" class="absolute z-10 bottom-[-20px] left-[20%]" />
+        <img src="./img/brandner-logo/Floor.svg" alt="Floor" class="absolute bottom-[-50px] left-[10%] z-0" />
+        <img src="./img/brandner-logo/virus-lg.svg" alt="Virus-lg" class="virus-lg absolute top-[20%] right-[10%]" />
+        <img src="./img/brandner-logo/virus-md.svg" alt="Virus-md" class="virus-md absolute bottom-[5%] right-[20%]" />
+        <img src="./img/brandner-logo/virus-sm.svg" alt="Virus-sm" class="virus-sm absolute top-[10%] left-[50%]" />
+        <img src="./img/brandner-logo/gray-virus-top.svg" alt="gray-virus-top" class="absolute right-0 top-[-5%]" />
+        <img src="./img/brandner-logo/gray-virus-sm.svg" alt="gray-virus-sm" class="absolute top-[50%] left-[60%]" />
+        <img src="./img/brandner-logo/gray-virus-md.svg" alt="gray-virus-sm" class="absolute bottom-[20%] right-[5%]" />
+      </div>
+      <!-- ------------------- End Brandner Image -------------------  -->
+      <div>
+        <!-- ------------------- End Brandner Wrapper -------------------  -->
+      </div>
+      <!-- -------------------  Brandner Mobile -------------------  -->
+      <div class="w-[80%] mx-auto md:hidden">
+        <img src="./img/brandner-logo/amico.svg" alt="amico" class="w-full" />
+      </div>
+      <!-- ------------------- End Brandner Mobile -------------------  -->
+    </div>
+    <!-- ------------------- End Brandner -------------------  -->
+  </section>
+
+  <!-- -------------------  Counter -------------------  -->
+  <div class="container p-4 bg-white rounded-xl shadow-[4px_4px_20px_rgba(0,0,0,0.08)]">
+    <!-- ------------------- Counter Wrapper -------------------  -->
+    <div class="space-y-4">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-2 text-center lg:grid-cols-4">
+        <div class="counter-box">
+          <p>Total Cases</p>
+          <h2>0</h2>
+          <small>+2,584</small>
+        </div>
+        <div class="counter-box">
+          <p>Active Cases</p>
+          <h2>0</h2>
+          <small>18% from total cases</small>
+        </div>
+        <div class="counter-box">
+          <p>Recovered</p>
+          <h2 class="!text-green-500">0</h2>
+          <small>55% from total cases</small>
+        </div>
+        <div class="counter-box">
+          <p>Deaths</p>
+          <h2 class="!text-red-500">0</h2>
+          <small>20% from total Cases</small>
+        </div>
+      </div>
+      <div class="flex justify-center">
+        <span class="flex text-[18px] text-gray-400"><img src="./img/counter/india.svg" alt="india" class="mr-4" />
+          India | Last update: April 04, 2020</span>
+      </div>
+    </div>
+    <!-- ------------------- End Counter Wrapper -------------------  -->
+  </div>
+
+  <!-- ------------------- End Counter -------------------  -->
+
+  <!-- -------------------  What's We Do -------------------  -->
+  <section class="container flex flex-col md:flex-row md:gap-x-[3rem]" id="what-we-do">
+    <div class="self-center lg:self-auto">
+      <img src="./img/what-we-do/What-we-do-logo.svg" alt="What-we-do-logo" />
+    </div>
+    <div class="flex flex-col space-y-5">
+      <div>
+        <h2 class="text-[36px]">What we do?</h2>
+        <span class="block w-[200px] h-[5px] bg-green-400 mt-[1rem]"></span>
+      </div>
+      <p>
+        Covid 19 positive or Pneumonitis patient will be <br />
+        treated at home as per doctor order by GNC <br />
+        certified nursing staff.
+      </p>
+      <ul class="what-we-do-list space-y-4 md:space-y-6">
+        <li>
+          <img src="./img/what-we-do/Virus-dot.png" alt="dot" />Facilities of
+          blood sugar
+        </li>
+        <li>
+          <img src="./img/what-we-do/Virus-dot.png" alt="dot" />B.P.
+          Measurement
+        </li>
+        <li>
+          <img src="./img/what-we-do/Virus-dot.png" alt="dot" />Spo2
+          Measurement
+        </li>
+        <li>
+          <img src="./img/what-we-do/Virus-dot.png" alt="dot" />Ryle's tube
+          insertion
+        </li>
+        <li>
+          <img src="./img/what-we-do/Virus-dot.png" alt="dot" />Catheterisation
+        </li>
+        <li>
+          <img src="./img/what-we-do/Virus-dot.png" alt="dot" />Dressing
+          facilities are available 24*7
+        </li>
+      </ul>
+      <a href="#">
+        <img src="./img/what-we-do/Contact-Us.svg" alt="Contact-Us" /></a>
+    </div>
+  </section>
+
+  <!-- ------------------- End What's We Do -------------------  -->
+
+  <!-- -------------------  Prevention -------------------  -->
+
+  <section id="prevention">
+    <div class="container">
+      <div>
+        <div class="space-y-4 text-center flex flex-col items-center">
+          <h1 class="text-[36px] font-semibold">Prevention</h1>
+          <span class="w-[120px] h-[5px] bg-green-400"></span>
+          <p class="text-[20px] font-medium text-gray-400">
+            Protect yourself and others around you by knowing the facts and
+            taking appropriate <br />
+            precautions. Floow advice provided by your local health authority.
+          </p>
+        </div>
+        <div class="prevention-image flex flex-col md:flex-row justify-center mt-8">
+          <img src="./img/prevention/Prevention-img-1.svg" alt="Prevention-img-1" />
+          <img src="./img/prevention/Prevention-img-2.svg" alt="Prevention-img-2" />
+          <img src="./img/prevention/Prevention-img-3.svg" alt="Prevention-img-3" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ------------------- End Prevention -------------------  -->
+  <!-- -------------------  Symptoms -------------------  -->
+  <section id="symptoms">
+    <div class="container relative flex flex-col justify-center items-center text-center gap-y-5">
+      <h2 class="text-[36px] font-semibold">Symptoms</h2>
+      <span class="w-[120px] h-[5px] bg-green-400"></span>
+      <p class="text-[20px] font-medium text-gray-400">
+        COVID-19 affects different people in different ways. Most infected
+        people will <br />
+        develop mild to moderate illness and recover without hospitalization.
+      </p>
+
+      <div>
+        <img src="./img/symptoms/Symptoms-main-image.svg" alt="Symptoms-main-image" />
+        <img src="./img/symptoms/Symptoms-virus-md.svg" alt="Symptoms-virus-md"
+          class="hidden lg:block lg:absolute lg:top-[20%] lg:left-[-15%]" />
+        <img src="./img/symptoms/Symptoms-virus-sm.svg" alt="Symptoms-virus-sm"
+          class="hidden lg:block lg:absolute lg:bottom-0 lg:right-[-13%]" />
+      </div>
+    </div>
+  </section>
+  <!-- ------------------- End Symptoms -------------------  -->
+  <!-- ------------------- Contact Us -------------------  -->
+  <section id="contact-us" class="w-full h-[1539px] flex items-center justify-center p-4 flex-col">
+    <div
+      class="contact-form relative w-full  max-w-[1168px]  h-[1236px]">
+      <!-- 2. สร้าง div นี้ขึ้นมาห่อ content ทั้งหมด และย้าย class style มาไว้ที่นี่ พร้อมกับเพิ่ม z-10 -->
+      <div class="relative z-10 h-full w-full bg-white px-2  py-2 shadow-2xl rounded-[40px] flex flex-col md:px-[6rem] md:py-[2rem] ">
+        <div class="flex flex-col items-center space-y-[1rem] mb-[4rem]">
+          <h2 class="font-semibold text-[36px]">Need Help!</h2>
+          <span class="w-[120px] h-[5px] bg-green-400"></span>
+          <p class="text-center">
+            Protect yourself and others around you by knowing the facts and
+            taking appropriate <br />
+            precautions. Floow advice provided by your local health authority.
+          </p>
+
+          <div>
+            <img src="./img/contact-us/Contact-us-main-image.svg" alt="Contact-us-main-image" />
+          </div>
+        </div>
+
+        <form action="" class="w-full flex flex-col gap-y-[2rem]">
+          <div class="flex flex-col items-center gap-x-[10px] justify-between  gap-y-[10px] md:flex-row">
+            <div class="flex flex-row items-center gap-x-[10px] ">
+              <label for=""><img src="./img/contact-us/number.svg" alt="number" />
+              </label>
+              <div>
+                <div>Danish GOHEL</div>
+                <div>(+91) 9157999875</div>
+              </div>
+            </div>
+            <div class="relative">
+              <input type="text" placeholder="Name" class=" p-2 bg-gray-100 rounded-md md:w-[200px] lg:w-[380px] lg:h-[65px] ">
+              <img src="./img/contact-us/name.svg" alt="name" class="absolute right-[5%] top-[35%]">
+            </div>
+          </div>
+
+          <div class="flex flex-col  items-center gap-x-[15px] justify-between gap-y-[10px] md:flex-row">
+            <div class="flex flex-row items-center gap-x-[10px]">
+              <label for=""><img src="./img/contact-us/number.svg" alt="number" />
+              </label>
+              <div>
+                <div>Nilesh Sondarva</div>
+                <div>(+91) 8980530888</div>
+              </div>
+            </div>
+            <div class="relative">
+              <input type="text" placeholder="Number" class=" p-2 bg-gray-100 rounded-md md:w-[200px] lg:w-[380px] lg:h-[65px]">
+              <img src="./img/contact-us/number-icon.svg" alt="number-icon" class="absolute right-[5%] top-[35%]">
+            </div>
+          </div>
+
+          <div class="flex justify-center md:justify-end">
+            <div class="relative  ">
+              <select class="p-2 bg-gray-100 rounded-md appearance-none text-gray-400 w-[200px] lg:w-[380px] lg:h-[65px] ">
+                <option  selected disabled>How can i help you</option>
+                <option value="value 1">value 1</option>
+                <option value="value 2">value 2</option>
+              </select>
+              <img src="./img/contact-us/dropdowm.svg" alt="dropdowm" class="absolute right-[5%] top-[35%]">
+            </div>
+          </div>
+
+          <div class="flex justify-center md:justify-end">
+            <div class="relative ">
+             <textarea class="p-2 bg-gray-100 w-[200px] rounded-md appearance-none text-gray-400 resize-none h-[150px] lg:w-[380px]  " placeholder="How can i help you"></textarea>
+              <img src="./img/contact-us/text.svg" alt="text" class="absolute right-[5%] top-[10%]">
+            </div>
+          </div>
+          <div class="flex justify-center md:justify-end md:me-[2rem] lg:me-[13rem]">
+            <a href="#" class="pointer"><img src="./img/contact-us/Click-to-send.svg" alt="Click-to-send"></a>
+          </div>
+        </form>
+      </div>
+      
+      <div class="border-bottom"></div>
+      <div class="border-bottom-2"></div>
+    </div>
+    <footer class="w-full flex justify-between mt-[5rem]">
+      <p class="text-white">© 2021, Design & Developed by Atik Gohel</p>
+      <a class="text-white" href="#">↑ Back to top</a>
+    </footer>
+  </section>
+
+  
+
+  <!-- ------------------- Contact Us -------------------  -->
+  <!-- ------------------- Scroll-Button -------------------  -->
+
+  <div class="scroll-top-button z-20">
+    <span class="scroll-top-value"> &#x1F815; </span>
+  </div>
+
+  <!-- ------------------- End Scroll-Button -------------------  -->
+  <script src="./src/script.js"></script>
+</body>
+
+</html>
